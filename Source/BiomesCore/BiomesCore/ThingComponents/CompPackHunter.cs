@@ -44,6 +44,7 @@ namespace BiomesCore
                          (pawn != mate || includeSelf) &&
                          mate.def == pawn.def &&
                          mate.Faction == pawn.Faction &&
+                         !mate.Downed &&
                          !mate.InMentalState &&
                          mate.Position.InHorDistOf(pawn.Position, range) &&
                          mate.GetDistrict() == room))
